@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnostic Center - Toolkit</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="main-header">
+        <div class="container">
+            <h1>Business Vocabulary Toolkit</h1>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <a href="index.html">🏠 Homepage</a>
+            <a href="diagnostic.html" class="active">🎯 Diagnostic Center</a>
+            <a href="library.html">📚 Email Library</a>
+            <a href="portfolio.html">🗂️ Portfolio Builder</a>
+            <a href="practice.html">🛠️ Practice & Tools</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2>🎯 Module 1: Diagnostic Center</h2>
+        
+        <h3>1.1 Self-Assessment Checklist</h3>
+        <p>Just finished writing an email? Use this interactive checklist to review it before sending.</p>
+        
+        <form class="interactive-checklist">
+            <div class="checklist-item">
+                <input type="checkbox" id="check1" name="check1">
+                <label for="check1"><strong>Register (Formality):</strong> Did I avoid informal words? (e.g., `want`, `need`, `get`, `a lot of`, `info`)</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="check2" name="check2">
+                <label for="check2"><strong>Collocations:</strong> Do my phrases sound natural? (e.g., `make a decision` not `do a decision`, `meet a deadline` not `finish a deadline`)</label>
+            </div>
+
+            <div class="checklist-item">
+                <input type="checkbox" id="check3" name="check3">
+                <label for="check3"><strong>Word Choice:</strong> Did I use the most precise and formal word? (e.g., `require` instead of `need`, `purchase` instead of `buy`)</label>
+            </div>
+
+            <div class="checklist-item">
+                <input type="checkbox" id="check4" name="check4">
+                <label for="check4"><strong>Word Form:</strong> Did I use the correct Noun/Verb/Adjective form? (e.g., `We need your approval` (noun) vs. `We need you to approve`)</label>
+            </div>
+            
+            <div class="checklist-item">
+                <input type="checkbox" id="check5" name="check5">
+                <label for="check5"><strong>Purpose:</strong> Is my Subject line clear and my Request concise?</label>
+            </div>
+        </form>
+
+        <h3 style="margin-top: 30px;">1.2 Diagnostic Quiz</h3>
+        <p>Take this short quiz (based on real errors) to see if you can identify common mistakes.</p>
+
+        <form id="diagnosticQuizForm">
+            
+            <div class="quiz-question">
+                <p><strong>1. (Register Error)</strong> Which sentence is the most formal?</p>
+                <label>
+                    <input type="radio" name="q1" value="a">
+                    a) I want to ask you about your new product line.
+                </label>
+                <label>
+                    <input type="radio" name="q1" value="b">
+                    b) I am writing to inquire about your new product line.
+                </label>
+                <label>
+                    <input type="radio" name="q1" value="c">
+                    c) I need you to send me details about your new product line.
+                </label>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>2. (Collocation Error)</strong> Fill in the blank: Please ____ sure that all figures are correct.</p>
+                <label>
+                    <input type="radio" name="q2" value="a">
+                    a) do
+                </label>
+                <label>
+                    <input type="radio" name="q2" value="b">
+                    b) be
+                </label>
+                <label>
+                    <input type="radio" name="q2" value="c">
+                    c) make
+                </label>
+            </div>
+
+            <div class="quiz-question">
+                <p><strong>3. (Register Error)</strong> Which sentence is too informal?</p>
+                <label>
+                    <input type="radio" name="q3" value="a">
+                    a) We require additional information.
+                </label>
+                <label>
+                    <input type="radio" name="q3" value="b">
+                    b) We need more info.
+                </label>
+                <label>
+                    <input type="radio" name="q3" value="c">
+                    c) Please provide us with further details.
+                </label>
+            </div>
+
+            <button type="submit" class="btn-submit-quiz">Submit Quiz</button>
+            <div id="quizResult" class="hidden">
+                </div>
+
+        </form>
+        </main>
+
+    <footer class="main-footer">
+        <p>Graduation Thesis 2025 - Group 01</p>
+        <p>Members: Hoang Phuong Dung, Pham Thi Huyen, Vu Khanh Linh</p>
+        <p>Supervisor: Nguyen Thi Thu Huong, M.A</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

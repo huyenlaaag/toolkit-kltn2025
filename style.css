@@ -1,0 +1,408 @@
+/* --- BIẾN CSS (Design System) --- */
+:root {
+    --primary-color: #005A9C;  /* Màu xanh đậm (chuyên nghiệp) */
+    --primary-hover: #004070;
+    --light-bg: #f8f9fa;
+    --white-bg: #ffffff;
+    --text-dark: #212529;
+    --text-light: #495057;
+    --border-color: #dee2e6;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --border-radius: 8px;
+    
+    /* === HIỆU ỨNG MỚI === */
+    --transition-speed: 0.2s ease-in-out; /* Tốc độ chuyển động */
+}
+
+/* --- Cài đặt chung --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    background-color: var(--light-bg);
+    color: var(--text-light);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+h1, h2, h3 {
+    color: var(--text-dark);
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+h1 { font-size: 2.25rem; font-weight: 700; }
+h2 { font-size: 1.75rem; font-weight: 500; border-bottom: 2px solid var(--border-color); padding-bottom: 10px; margin-top: 20px; }
+h3 { font-size: 1.25rem; font-weight: 500; margin-top: 25px; }
+p { margin-bottom: 1rem; }
+a { color: var(--primary-color); text-decoration: none; }
+ul, ol { margin-left: 20px; margin-bottom: 1rem; }
+
+/* --- Header & Footer --- */
+.main-header {
+    background-color: var(--primary-color);
+    color: var(--white-bg);
+    padding: 30px 0;
+    text-align: center;
+}
+.main-header h1 { color: var(--white-bg); }
+.main-header p { font-size: 1.15rem; opacity: 0.9; }
+
+.main-footer {
+    text-align: center;
+    background-color: #343a40;
+    color: #ccc;
+    padding: 30px;
+    margin-top: auto;
+}
+.main-footer p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+/* --- Thanh điều hướng (Nav) --- */
+.main-nav {
+    background-color: var(--white-bg);
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.main-nav a {
+    color: var(--text-dark);
+    padding: 10px 15px;
+    font-weight: 500;
+    border-radius: 4px;
+    
+    /* === HIỆU ỨNG MỚI === */
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+.main-nav a:hover {
+    color: var(--primary-color);
+    background-color: #f1f1f1;
+}
+.main-nav a.active {
+    background-color: var(--primary-color);
+    color: var(--white-bg);
+}
+.main-nav a.active:hover {
+    background-color: var(--primary-hover);
+    color: var(--white-bg);
+}
+
+/* --- Nội dung chính --- */
+main {
+    background-color: var(--white-bg);
+    padding: 25px 30px;
+    margin: 25px auto;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    width: 100%;
+}
+
+/* --- Các thành phần đặc biệt --- */
+
+/* Nút bấm (Toggle) cho Quiz và Email */
+.toggle-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #f0f0f0;
+    border: none;
+    text-align: left;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 10px;
+    color: var(--text-dark);
+    
+    /* === HIỆU ỨNG MỚI === */
+    transition: background-color var(--transition-speed);
+}
+.toggle-button:hover {
+    background-color: #e0e0e0;
+}
+.toggle-content {
+    padding: 15px;
+    border: 1px solid var(--border-color);
+    border-top: none;
+    border-radius: 0 0 4px 4px;
+}
+.hidden {
+    display: none;
+}
+
+/* Khung nhúng (Google Forms, Quizlet) */
+.embed-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 56.25%; /* 16:9 Aspect Ratio */
+    margin-top: 20px;
+}
+.embed-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Khung email (chứa <pre>) */
+.email-box {
+    background-color: #fdfdfd;
+    padding: 0;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+.email-box pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-family: inherit;
+    font-size: 0.9em;
+    margin: 0;
+    padding: 20px;
+}
+/* Khung chú thích Email */
+.annotation {
+    background-color: #fff9c4;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 5px solid #fbc02d;
+    font-family: 'Roboto', sans-serif;
+    font-style: italic;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+/* Bảng và Nút Download */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+table th, table td {
+    border: 1px solid var(--border-color);
+    padding: 12px;
+    text-align: left;
+    
+    /* === HIỆU ỨNG MỚI === */
+    transition: background-color var(--transition-speed);
+}
+table th {
+    background-color: #f2f2f2;
+}
+table tr:hover td {
+    background-color: #f8f9fa; /* Hover trên hàng của bảng */
+}
+
+.btn-download {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white-bg);
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: 500;
+    margin-top: 20px;
+    
+    /* === HIỆU ỨNG MỚI === */
+    transition: background-color var(--transition-speed), transform 0.15s ease;
+}
+.btn-download:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px); /* Hiệu ứng nhấc lên */
+}
+
+/* === CÁC KHỐI ĐỊNH DẠNG MỚI TỪ NÂNG CẤP TRƯỚC === */
+
+/* Định dạng cho checklist (Trang 1) */
+.interactive-checklist {
+    background-color: #fdfdfd;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 20px;
+}
+.checklist-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+.checklist-item input[type="checkbox"] {
+    width: 1.3em;
+    height: 1.3em;
+    margin-right: 12px;
+    margin-top: 4px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+.checklist-item label {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-dark);
+    cursor: pointer;
+}
+
+/* Định dạng cho Quiz (Trang 1) */
+.quiz-question {
+    background-color: #f8f9fa;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.quiz-question p {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+.quiz-question label {
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    
+    /* === HIỆU ỨNG MỚI === */
+    transition: background-color var(--transition-speed);
+}
+.quiz-question label:hover {
+    background-color: #e9ecef;
+}
+.quiz-question input[type="radio"] {
+    margin-right: 10px;
+}
+
+/* Nút nộp bài Quiz (Trang 1) */
+.btn-submit-quiz {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    
+    /* === HIỆU ỨNG MỚI === */
+    transition: background-color var(--transition-speed), transform 0.15s ease;
+}
+.btn-submit-quiz:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+}
+#quizResult {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 5px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+.quiz-result-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+.quiz-result-fail {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Định dạng bài tập tương tác (Trang 4) */
+.interactive-exercise {
+    background-color: #f8f9fa;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+.practice-input {
+    padding: 8px 10px;
+    font-size: 1rem;
+    border: 2px solid var(--border-color);
+    border-radius: 4px;
+    flex-grow: 1;
+    
+    /* === HIỆU ỨNG MỚI === */
+    transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+.practice-input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(0,90,156,0.2);
+    outline: none;
+}
+.btn-check {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    
+    /* === HIỆU ỨNG MỚI === */
+    transition: background-color var(--transition-speed);
+}
+.btn-check:hover {
+    background-color: var(--primary-hover);
+}
+.feedback-text {
+    font-size: 0.9rem;
+    font-weight: 500;
+    width: 100%;
+    display: none;
+    margin-top: 5px;
+}
+.interactive-exercise.rewrite {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+}
+.interactive-exercise.rewrite p {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    margin-bottom: 0;
+}
+.interactive-exercise.rewrite label {
+    font-weight: 500;
+}
+.interactive-exercise.rewrite .practice-input {
+    width: 100%;
+}
+
+/* Các lớp trạng thái (Đúng/Sai) */
+.practice-input.correct {
+    border-color: #28a745;
+    background-color: #f0fff4;
+}
+.practice-input.incorrect {
+    border-color: #dc3545;
+    background-color: #fff5f5;
+}
+.feedback-text.correct-feedback {
+    display: block;
+    color: #28a745;
+}
+.feedback-text.incorrect-feedback {
+    display: block;
+    color: #dc3545;
+}
